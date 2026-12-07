@@ -1,0 +1,6 @@
+# DeadPool Backtester — runtime dependencies (stdlib-first by design)
+# The data fetch layer uses only the Python standard library (urllib),
+# so the core pipeline runs with zero installs. The packages below are
+# for tests and local development convenience.
+pytest>=8.0
+python-dotenv>=1.0

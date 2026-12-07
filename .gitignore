@@ -1,0 +1,27 @@
+# Secrets — NEVER commit an API key (a leaked key disqualifies the entry)
+.env
+.env.*
+!.env.example
+*api_key*
+*apikey*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Data: snapshots can be large; only small curated samples are committed
+data/snapshots/*
+!data/snapshots/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
